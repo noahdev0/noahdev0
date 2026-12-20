@@ -22,13 +22,14 @@
 
 ```js
 const noah = {
-  role:     "Full-Stack Developer @ Feeef",
-  location: "Blida, Algeria",
-  frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
-  backend:  ["Node.js", "AdonisJS", "Express", "Python", "FastAPI"],
-  data:     ["PostgreSQL", "MongoDB", "Redis", "SQLite", "PocketBase"],
-  ships_to: ["web", "mobile (Flutter, PWA)", "desktop (Qt)"],
-  awards:   ["Coding Master Hackathon winner (2nd Edition)", "HackFest winner"],
+  role:      "Full-Stack Developer @ Feeef",
+  location:  "Blida, Algeria",
+  languages: ["TypeScript", "Python", "Rust", "Dart", "Go"],
+  frontend:  ["React", "Next.js", "Astro", "Tailwind CSS", "Framer Motion", "Three.js"],
+  backend:   ["Node.js", "AdonisJS", "Express", "Hono", "Axum", "FastAPI", "Django"],
+  data:      ["PostgreSQL", "MongoDB", "Redis", "SQLite", "PocketBase", "Supabase", "Firebase"],
+  ships_to:  ["web", "mobile (Flutter, Capacitor, PWA)", "desktop (Electron, Tauri, Qt)"],
+  awards:    ["Coding Master Hackathon winner (2nd Edition)", "HackFest winner"],
 };
 ```
 
@@ -39,15 +40,15 @@ I build software people run their business on: e-commerce for cash-on-delivery m
 ### Tech stack
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,python,fastapi,django,postgres,mongodb,redis,flutter,tailwind,docker,githubactions,vercel&perline=8&theme=dark" alt="TypeScript, React, Next.js, Node.js, Express, Python, FastAPI, Django, PostgreSQL, MongoDB, Redis, Flutter, Tailwind, Docker, GitHub Actions, Vercel" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,python,rust,dart,go,react,nextjs,astro,vite,tailwind,threejs,nodejs,express,fastapi,django,flask,postgres,mongodb,redis,sqlite,supabase,firebase,prisma,flutter,electron,tauri,docker,githubactions,vercel&perline=10&theme=dark" alt="TypeScript, JavaScript, Python, Rust, Dart, Go, React, Next.js, Astro, Vite, Tailwind, Three.js, Node.js, Express, FastAPI, Django, Flask, PostgreSQL, MongoDB, Redis, SQLite, Supabase, Firebase, Prisma, Flutter, Electron, Tauri, Docker, GitHub Actions, Vercel" /></a>
 </p>
 
 | Area | What I do |
 |------|-----------|
-| **Frontend** | React and Next.js apps with server rendering, clean components and responsive layouts |
-| **Backend** | APIs in AdonisJS, Express and FastAPI on PostgreSQL, MongoDB and Redis |
-| **Mobile & desktop** | Flutter apps, offline-first PWAs and Qt desktop software for Windows |
-| **Ops** | Docker deployments on Dokploy, Coolify and Vercel, with GitHub Actions |
+| **Frontend** | React, Next.js and Astro apps with server rendering, clean components, responsive layouts and 3D with Three.js |
+| **Backend** | APIs in AdonisJS, Express, Hono, Rust (Axum) and FastAPI on PostgreSQL, MongoDB, Redis and PocketBase |
+| **Mobile & desktop** | Flutter and Capacitor apps, offline-first PWAs, and desktop apps with Electron, Tauri and Qt |
+| **Ops** | Docker deployments on Dokploy, Coolify and Vercel, GitHub Actions, and Playwright and Vitest tests |
 
 ---
 
